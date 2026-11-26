@@ -1,0 +1,1 @@
+import{C as e}from"./index-5c5780ce.js";import{af as t}from"./index-1c024ea2.js";const r="prod",n=e.enc.Utf8.parse(t[r].key),o=e.enc.Utf8.parse(t[r].iv);function p(t){const r=e.enc.Utf8.parse(t);return e.AES.encrypt(r,n,{iv:o,mode:e.mode.CBC,padding:e.pad.Pkcs7}).ciphertext.toString()}export{p as E};

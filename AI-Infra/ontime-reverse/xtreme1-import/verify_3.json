@@ -1,0 +1,39 @@
+{
+ "dataset": "Ontime_18969_原始点云",
+ "datasetId": 3,
+ "frames": 20,
+ "checked": [
+  {
+   "frame": "1785997273.200",
+   "scene": "scene_sgm_d0767a471850fa0a",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "6df6e669dd9d634d4c6c2d2957070f814f9ff5eeced992dfd53c00e9890bfe83"
+  },
+  {
+   "frame": "1785997274.200",
+   "scene": "scene_sgm_d0767a471850fa0a",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "fa37487b0e57ddb7e90d4ae2098ead9b8363137c5f4bdb0baeae1681d1f69005"
+  },
+  {
+   "frame": "1785997275.200",
+   "scene": "scene_sgm_d0767a471850fa0a",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "af5cc1951faccb81cfd744aa5aa66229b1baeb9e5f0dee2a4bfb25d78f47e5bc"
+  },
+  {
+   "frame": "1785997292.200",
+   "scene": "scene_sgm_6d4d6c96edf87353",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "b8b0a98272b4fd9fe0511c155f6f2003e956e065f5c29cd3ddad615ede8cd29b"
+  }
+ ]
+}

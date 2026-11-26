@@ -1,0 +1,40 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const client = require('./bridge-client.js');
+const ticket = {kind:'pcd', frameName:'123.200.pcd', downloadId:7, datasetId:'61902', projectId:'60',recordId:'33841',filename:'D:\\Downloads\\SGM-packets\\frame-123.200.pcd',fileSize:512,url:'http://never-send.invalid/?secret=abc'};
+test('receipt carries local path, bytes and separate identifiers, never the editor URL or a fabricated packet id', () => {
+  const payload = client.receipt(ticket);
+  assert.equal(payload.packetId,null);
+  assert.equal(payload.sourceDatasetId,'61902');
+  assert.equal(payload.relativePath,'SGM-packets/frame-123.200.pcd');
+  assert.equal(payload.recordId,'33841');
+  assert.ok(!JSON.stringify(payload).includes('never-send'));
+  assert.throws(()=>client.receipt({...ticket,filename:'relative.zip'}));
+  assert.throws(()=>client.receipt({...ticket,fileSize:0}));
+});
+test('offline receipt survives temporary connection failure and is acknowledged once after reconnection', async t => {
+  const values = {x1BridgePairing:'local-test-key'}, resultId='abcdef01'.repeat(4);
+  const local = {get:async key => ({[key]:values[key]}),getKeys:async()=>Object.keys(values),set:async val=>Object.assign(values,val),remove:async key=>delete values[key]};
+  const replacements={storage:{local},alarms:{get:async()=>true}};
+  t.after(()=>{delete global.chrome;});
+  global.chrome=replacements;
+  const send=t.mock.method(global,'fetch',async()=>{throw Error('offline');});
+  const pending=await client.submit(ticket);
+  assert.equal(pending.jobId,'local-7');
+  assert.equal(values['x1Receipt:7'].payload.frameName,ticket.frameName);
+  assert.equal((await client.status('local-7')).state,'pending');
+  const paths=[];
+  send.mock.mockImplementation(async (url,options)=>{
+    paths.push(new URL(url).pathname);
+    assert.equal(new URL(url).origin,'http://127.0.0.1:18767');
+    assert.equal(options.redirect,'error');
+    return Response.json({jobId:resultId,state:paths.length===1?'queued':'complete',viewerUrl:'https://elsewhere.invalid/untrusted'});
+  });
+  values['x1Receipt:7'].next=0;
+  await client.drain();
+  assert.equal((await client.status('local-7')).state,'complete');
+  assert.equal(values['x1Receipt:7'].payload,undefined);
+  assert.equal((await client.submit(ticket)).jobId,resultId);
+  assert.deepEqual(paths,['/v1/jobs','/v1/jobs/'+resultId+'/status']);
+  assert.equal(values['x1Receipt:7'].result.viewerUrl,undefined);
+});

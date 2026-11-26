@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>提包页下载链接</title>
+<style>body{font:14px/1.5 system-ui;width:310px;margin:16px;color:#182b3b}button{padding:6px 10px;margin-bottom:6px}p{overflow-wrap:anywhere}textarea{box-sizing:border-box;width:100%;margin-bottom:8px}hr{border:0;border-top:1px solid #ccc}</style>
+<h3>当前标注记录</h3><p id="capture" role="status">正在检查…</p>
+<p id="evidence" hidden></p>
+<button id="copy" hidden>复制下载链接</button> <button id="show" hidden>在文件夹中显示</button>
+<textarea id="manual" aria-label="下载链接，可手动复制" rows="3" readonly hidden></textarea>
+<hr><h3>本机 Xtreme1</h3>
+<p id="importState" role="status"></p><a id="viewer" target="_blank" rel="noopener noreferrer" hidden>预览点云</a>
+<a id="dataset" target="_blank" rel="noopener noreferrer" hidden>打开数据集进行标注</a>
+<button id="retry" hidden>重试文件交接</button>
+<button id="handoff">让本机取整包</button>
+<p id="handoffState" role="status"></p>
+<details id="pairing"><summary id="pairSummary">首次配对</summary>
+<p>先启动项目中的「启动自动导入.cmd」，将其显示的本机配对码粘贴到这里。</p>
+<input type="password" id="token" aria-label="本机配对码" autocomplete="off" placeholder="本机配对码">
+<button id="pair">连接本机</button> <button id="disconnect" hidden>停止自动导入</button><p id="pairStatus" role="status"></p></details>
+<hr><p id="status" role="status">正在检查当前页面…</p>
+<button id="bind" hidden>将当前页设为提包页</button> <button id="off" hidden>取消绑定</button>
+<script src="popup.js"></script></html>

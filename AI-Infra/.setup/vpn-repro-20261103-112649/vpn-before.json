@@ -1,0 +1,12 @@
+{
+  "Name": "123",
+  "ServerAddress": "221.13.13.162",
+  "TunnelType": "L2tp",
+  "ConnectionStatus": "Disconnected",
+  "SplitTunneling": true,
+  "AuthenticationMethod": [
+    "Eap",
+    "MsChapv2"
+  ],
+  "EncryptionLevel": "Optional"
+}

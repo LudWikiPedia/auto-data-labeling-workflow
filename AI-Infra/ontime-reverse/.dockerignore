@@ -1,0 +1,16 @@
+# 数据与凭据不进镜像：镜像只承载「环境」
+raw/
+xtreme1-import/
+bundle/
+api-shots/
+_loot/
+__pycache__/
+*.pyc
+*.pem
+_auth.json
+inventory*.json
+_sweep_result.json
+*.log
+.git/
+.gitignore
+启动控制台.cmd

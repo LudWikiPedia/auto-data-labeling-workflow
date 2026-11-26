@@ -1,0 +1,1 @@
+import s from"./index-1972c5ab.js";import{d as a,c as e,f as i,i as d}from"./index-1c024ea2.js";const f={class:"w-full h-full"},l=a({__name:"index",setup:a=>(a,l)=>(d(),e("div",f,[i(s)]))});export{l as default};

@@ -1,0 +1,85 @@
+{
+ "recordId": 34098,
+ "frames": [
+  2783221
+ ],
+ "files": [
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\cameraConfig\\1786497616.200.json",
+   "bytes": 2414,
+   "sha256": "cc3c2b9f63ab9df928ef256cf38517f7394f79d8e0cc9f15edbad6fd981b23f1",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "cameraConfig",
+   "size": 2414,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/camera_config/1786497616.200.json"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\position\\1786497616.200.json",
+   "bytes": 623,
+   "sha256": "14ba8c8ff1ad9c06e54b32f098e02145df64e9872559d8695f5555c7130df2eb",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "position",
+   "size": 623,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/position/1786497616.200.json"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\image0\\1786497616.200.png",
+   "bytes": 1823376,
+   "sha256": "09f48cb157de8dae767455548912a25bce7636eac93e3cb8961ee8384ea786c6",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "image0",
+   "size": 1823376,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/image0/1786497616.200.png"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\image3\\1786497616.200.png",
+   "bytes": 1747665,
+   "sha256": "da535626fc66eb006b0490f3273fd2c06f254d06366eec7b4dc8d791a2f04545",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "image3",
+   "size": 1747665,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/image3/1786497616.200.png"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\image1\\1786497616.200.png",
+   "bytes": 1745420,
+   "sha256": "a8c75a3b5f18d9f02fe138f22296bff330697707cb612bb5a3988f6616dee94f",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "image1",
+   "size": 1745420,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/image1/1786497616.200.png"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\image2\\1786497616.200.png",
+   "bytes": 1811481,
+   "sha256": "a34861a913cc50f393f3e13bcc56d80728e8679356ab6d8aae9e413ebc449ad1",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "image2",
+   "size": 1811481,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/image2/1786497616.200.png"
+  },
+  {
+   "path": "D:\\All Projects\\AI-Infra\\ontime-reverse\\raw\\record_34098\\1786497616.200\\pointCloud\\1786497616.200.pcd",
+   "bytes": 18426048,
+   "sha256": "4912ce2ac5969fbc4842dc0ee717e8ef80257c8e60ad2118ba82c59cb0569c7b",
+   "status": "ok",
+   "frame": "1786497616.200",
+   "dir": "pointCloud",
+   "size": 18426048,
+   "bucket": "gt-bucket-1356874359",
+   "object": "gt_labeling_data/gt_labeling_data_ruqi/annotation/116/58620/2179e14ac4f64faabf521794252a86b6/3D-C1UL_00004C_202608120918_I_D_75426280-0788-4f2d-b05a-fc3931957848_ruqi_first/point_cloud/1786497616.200.pcd"
+  }
+ ]
+}

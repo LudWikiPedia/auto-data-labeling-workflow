@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xtreme1 本地 AI 全局标注测试"
+  short_description: "检查新电脑环境，部署 Xtreme1 与点云检测服务，验证空白点云到人工审核的完整流程"
+  default_prompt: "使用 $xtreme1-local-ai-test 检查这台新电脑，条件满足后部署 Xtreme1，并用官方示例验证 AI 整帧点云预标注和人工修改保存。"

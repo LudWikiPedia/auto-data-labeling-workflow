@@ -1,0 +1,35 @@
+{
+ "dataset": "Ontime_18969_原始点云",
+ "datasetId": 3,
+ "frames": 20,
+ "checked": [
+  {
+   "frame": "1785997273.200",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "6df6e669dd9d634d"
+  },
+  {
+   "frame": "1785997274.200",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "fa37487b0e57ddb7"
+  },
+  {
+   "frame": "1785997275.200",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "af5cc1951faccb81"
+  },
+  {
+   "frame": "1785997292.200",
+   "stored": 18432192,
+   "local": 18432192,
+   "same": true,
+   "sha256": "b8b0a98272b4fd9f"
+  }
+ ]
+}

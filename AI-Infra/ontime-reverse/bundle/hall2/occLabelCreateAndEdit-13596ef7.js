@@ -1,0 +1,1 @@
+import{_ as t}from"./occLabelCreateAndEdit.vue_vue_type_script_setup_true_lang-09b39ee9.js";import"./index-dd831813.js";import"./customElementAttrsTree-edf14496.js";import"./index-1c024ea2.js";import"./projectApi-9bff01f9.js";import"./ontologyApi-af2e507a.js";export{t as default};

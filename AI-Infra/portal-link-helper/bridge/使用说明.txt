@@ -1,0 +1,26 @@
+本机 Xtreme1 导入桥
+
+启动本机 Xtreme1 后，可在项目根目录打开 PowerShell，再运行：
+  python -B -X utf8 portal-link-helper/bridge/bridge.py --pair
+  python -B -X utf8 portal-link-helper/bridge/bridge.py
+第一条只显示本机配对码。把它填到 Edge 的提包助手；不要发到聊天或共享文件。第二条启动桥，输入此电脑的 Xtreme1 账号（邮箱）和密码，保持窗口打开。登录仅发送到 http://127.0.0.1:18090 ，密码不落盘。切勿输入公司平台账号。若为 Xtreme1 设置过自定义密码，直接输入本地网页登录时用的密码。
+
+如 Edge 使用自定义下载目录，两条命令中的第二条加 --downloads "D:\实际下载目录"。默认使用 Windows 为此用户设置的“下载”已知文件夹。默认只接受当前工作区的已安装扩展 ID；若移机导致扩展 ID 变化，可从 edge://extensions 复制新 ID，启动时加 --extension-id 对应ID。未配对的小工具和内网页面不能提交回执。桥无需访问公司网络、同学的电脑或 Tailscale。
+
+扩展将浏览器已下载文件的编号、绝对路径、相对位置和字节数作为回执发给本机桥，不把公司登录凭据或下载链接发给 Xtreme1。桥仅处理下载目录的根目录或 SGM-packets 子目录，拒绝外部路径、硬链接、符号链接、未完成文件和不匹配的文件大小，并使用 SHA-256 做幂等检查。桥为每个通过检查的文件保存一份临时快照；导入核对成功后清理桥自己的快照，保留原下载和 Xtreme1 结果。不要移动尚未提交回执的下载文件。
+
+完整包与分帧
+• 完整 ZIP：支持已解密且有 FILE_INDEX.json 的 SGM 原包、或 Xtreme1 原生点云包（不含标注），单包上限 512 MiB，仍沿用改造后的 Xtreme1 网关及其限制。成功后提供本地第一帧的查看链接。进入 Xtreme1 数据集可以按正常操作编辑。
+• 单独 PCD：要求可信来源给出的记录编号、原始帧文件名、以及格式自洽的未压缩二进制 XYZ PCD。桥会将原始字节放入标准 Xtreme1 场景 ZIP，按本地账号、项目、标注记录、源数据集汇入同一独立“部分点云”数据集，不补造相机、照片或帧。每个不同帧/版本使用独立 scene；相同来源的相同文件名和字节只导入一次。处理完这一帧不代表整个题包已齐。
+
+状态及恢复
+• waiting_login：本机 Xtreme1 会话不存在或过期，关闭桥窗口，用原来的本地 Xtreme1 账号重启；已接收的文件和进度仍在。
+• waiting_x1：Xtreme1 暂时不可用；桥会在可安全重试的位置继续。支持的无交互模式是启动前通过受信任的本机进程注入 SGM_XTREME1_TOKEN，再传 --no-prompt。不设置 token 的 --no-prompt 只接收，不写入 Xtreme1。
+• parsing：已经提交，等待 Xtreme1 解析并让首帧的点云数据可见。
+• needs_review：例如提交后连接中断、无法确认是否成功。桥不会为此重新投递一份，先在对应本地数据集中查看导入记录。failed 表示文件无效或平台已明确失败。
+• complete：已由本机平台确认导入结束并检查了点云资源。不是质检通过，也不表示已经推理或保存标注。
+
+配对码和任务状态位于当前用户的 %LOCALAPPDATA%\SGM-Xtreme1-Bridge。默认配对码保存在 pairing.key，任务清单保存在 jobs.db，待处理文件在 spool。不要把这个目录提交到 Git 或分享。关闭桥仅停止处理，不会删除已保存的本地标注。
+
+复验（不依赖真实账号或客户数据）：
+  python -B -X utf8 -m unittest discover -s portal-link-helper/bridge -p test_bridge.py

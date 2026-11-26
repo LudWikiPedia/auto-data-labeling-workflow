@@ -1,0 +1,1 @@
+import{a as t}from"./index-1c024ea2.js";function o(o){const s={labelWidth:100,labelPosition:"left",size:"default",showBtutton:!0,showCancelButton:!0,showSubmitBuuton:!0,cancelButtonText:"取消",submitButtonText:"保存",scrollToError:!0,disabled:!1,...o,fields:o.fields.map((t=>(t.span=t.span??6,t)))};return{formOptions:t(s)}}export{o as u};

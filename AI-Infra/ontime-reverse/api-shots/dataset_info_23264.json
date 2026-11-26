@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "code": 0,
+    "message": "",
+    "data": {
+      "id": 23264,
+      "name": "3D-C1UL_00004C_202608061420_O_P_74f7ca0f-122a-4afd-a9b9-ce55e4a02018_0",
+      "type": "LIDAR_FUSION",
+      "description": null,
+      "annotatedCount": null,
+      "notAnnotatedCount": null,
+      "invalidCount": null,
+      "itemCount": null,
+      "datas": null,
+      "permissionType": "0",
+      "allowedUserIds": null,
+      "createBySelf": false,
+      "classAttributes": null,
+      "batchId": 63,
+      "sampleTaskPackParentId": null,
+      "acceptBatchId": null,
+      "files": null,
+      "pointCloudDataType": null,
+      "thirdPartyInspectionStatus": null,
+      "saveProjectionResult": false,
+      "activityDeadline": null,
+      "activityTimeRemaining": null
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-03",
+  "entry": "123",
+  "configuration_preexisting": {
+    "server": "221.13.13.162",
+    "protocol": "L2tp",
+    "split_tunneling": true,
+    "routes": [
+      "9.20.7.7/32",
+      "9.20.7.15/32"
+    ]
+  },
+  "credentials": "Only this entry saved RAS parameters used; no credentials logged",
+  "tests": [
+    {
+      "case": "Original Ikuuu TUN, saved RAS parameters",
+      "result": "test timeout, not a server error",
+      "seconds": 60
+    },
+    {
+      "case": "TUN with temporary server-only WLAN route",
+      "result": "test timeout; temporary route removed",
+      "seconds": 60
+    },
+    {
+      "case": "Ikuuu system proxy, TUN off, original authentication",
+      "result": "test timeout, not a server error",
+      "seconds": 60
+    },
+    {
+      "case": "System proxy, MSChapv2 only",
+      "result": "Windows RAS error 789 during security negotiation",
+      "elapsed": 65.09,
+      "authentication_restored": true
+    },
+    {
+      "case": "System proxy, original authentication, IPsec Policy Agent started temporarily",
+      "result": "Windows RAS error 789 during security negotiation",
+      "elapsed": 65.08,
+      "service_state_restored": true,
+      "service_startup_type_changed": false
+    }
+  ],
+  "public_checks_in_system_proxy_mode": {
+    "google_generate_204_via_proxy": 204,
+    "baidu_direct": 200,
+    "microsoft_direct": 200
+  },
+  "not_done": [
+    "No customer page or storage probes sent before verified VPN route",
+    "No Clash extension files installed: this machine uses Ikuuu",
+    "No PSK guessing, certificate installation, firewall changes or global IPsec policy changes"
+  ],
+  "remaining_phonebook_differences": [
+    "HighDateTime",
+    "LowDateTime"
+  ],
+  "vpn_settings_restored": true,
+  "ikuuu_mode_restore": "Verified TUN mode, system proxy disabled; original node retained",
+  "final_state": {
+    "company_vpn": "Disconnected",
+    "temporary_server_route_removed": true,
+    "authentication_restored": true,
+    "policy_agent": "Stopped; original Manual startup unchanged",
+    "public_204": 204,
+    "public_site": 200
+  }
+}

@@ -1,0 +1,1 @@
+import{_ as t}from"./dataLabelCreateAndEdit.vue_vue_type_script_setup_true_lang-c5d73538.js";import"./ontologyApi-af2e507a.js";import"./index-1c024ea2.js";import"./index-dd831813.js";import"./customElementAttrsTree-edf14496.js";import"./projectApi-9bff01f9.js";import"./data-756cf56e.js";export{t as default};

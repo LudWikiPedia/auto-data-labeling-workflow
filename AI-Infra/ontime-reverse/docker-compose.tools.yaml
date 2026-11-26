@@ -1,0 +1,30 @@
+# 队友调试用：环境在镜像里，源码用卷挂进来，凭据用环境变量注入。
+#
+#   docker compose -f docker-compose.tools.yaml up -d --build
+#   打开 http://127.0.0.1:18091
+#
+# 想临时跑别的命令：
+#   docker compose -f docker-compose.tools.yaml run --rm console python ontime.py doctor
+name: ontime-tools
+
+services:
+  console:
+    build: .
+    image: ontime-tools:local
+    working_dir: /app
+    command: ["python", "panel.py"]
+    ports:
+      - "127.0.0.1:18091:18091"
+    environment:
+      # 内网标注平台：容器要能走通宿主的 VPN 路由
+      ONTIME_BASE: ${ONTIME_BASE:-http://9.20.7.7:8070}
+      # 本地 Xtreme1 跑在宿主机上；容器里 127.0.0.1 是自己，所以用这个别名
+      XTREME1_BASE: ${XTREME1_BASE:-http://host.docker.internal:18090}
+      # 登录态：不要写进镜像，从宿主环境传入
+      ONTIME_TOKEN: ${ONTIME_TOKEN:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # 源码热挂载：改 .py 立即生效，不用重建镜像
+      - ./:/app
+    restart: unless-stopped

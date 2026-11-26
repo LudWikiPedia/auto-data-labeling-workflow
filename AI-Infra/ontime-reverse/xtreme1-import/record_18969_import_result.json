@@ -1,0 +1,35 @@
+{
+ "source": "record_18969",
+ "datasetName": "Ontime_18969_原始点云",
+ "zips": [
+  "D:\\All Projects\\AI-Infra\\ontime-reverse\\xtreme1-import\\record_18969_raw_part1.zip",
+  "D:\\All Projects\\AI-Infra\\ontime-reverse\\xtreme1-import\\record_18969_raw_part2.zip"
+ ],
+ "imports": [
+  {
+   "datasetId": 3,
+   "frames": 10,
+   "added": 10,
+   "scenes": [
+    "scene_sgm_d0767a471850fa0a"
+   ],
+   "serial": "2118273738824679424"
+  },
+  {
+   "datasetId": 3,
+   "frames": 20,
+   "added": 10,
+   "scenes": [
+    "scene_sgm_6d4d6c96edf87353",
+    "scene_sgm_d0767a471850fa0a"
+   ],
+   "serial": "2118273840276504576"
+  }
+ ],
+ "frames": 20,
+ "scenes": [
+  "scene_sgm_6d4d6c96edf87353",
+  "scene_sgm_d0767a471850fa0a"
+ ],
+ "seconds": 60.8
+}

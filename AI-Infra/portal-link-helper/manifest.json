@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "提包页下载链接",
+  "version": "1.4.0",
+  "description": "识别当前标注记录，交给本机服务取整包并导入 Xtreme1（同时保留下载文件交接）。",
+  "permissions": ["storage", "webRequest", "downloads", "alarms"],
+  "host_permissions": ["http://9.20.7.7/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "查看题包下载", "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["http://9.20.7.7/tool/pc/*"],
+    "js": ["editor-signal.js"],
+    "run_at": "document_start"
+  },{
+    "matches": ["http://9.20.7.7/*"],
+    "js": ["matcher.js", "page.js"],
+    "run_at": "document_idle"
+  }]
+}

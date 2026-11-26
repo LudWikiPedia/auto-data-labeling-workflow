@@ -1,0 +1,1 @@
+import{a as e,A as a}from"./index-1c024ea2.js";function n(n={}){const g=e({total:0,pageIndex:1,pageSize:n.pageSize??10,pageSizes:n.pageSizes??[10,20,50],small:!1,background:!1,disabled:!1});return{totalChange:e=>{g.total=e},handleSizeChange:e=>{g.pageIndex=1,g.pageSize=e},handleCurrentChange:e=>{g.pageIndex=e},...a(g)}}export{n as u};

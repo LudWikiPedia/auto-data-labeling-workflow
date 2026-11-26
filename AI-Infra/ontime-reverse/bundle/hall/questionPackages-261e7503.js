@@ -1,0 +1,1 @@
+import{aa as t}from"./index-1c024ea2.js";function a(a){return t({url:"annotationV2/job/log/page",method:"post",data:a})}function o(a){return t({url:`annotationV2/newflow/getTaskOperationListByDatasetId/${a}`,method:"get"})}export{a,o as q};

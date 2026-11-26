@@ -1,0 +1,14 @@
+Original PolicyAgent status: Stopped
+PolicyAgent running; startup type unchanged.
+{"read_saved_params_code": 0, "saved_password": true, "saved_username_present": true, "structure_size": 2120}
+{"dial_start_code": 0}
+{"state": 0, "error": 0, "elapsed": 0.03}
+{"state": 1, "error": 0, "elapsed": 0.03}
+{"state": 2, "error": 0, "elapsed": 0.05}
+{"state": 2, "error": 789, "elapsed": 65.08}
+{"final_error": 789, "message": "L2TP \u8fde\u63a5\u5c1d\u8bd5\u5931\u8d25\uff0c\u56e0\u4e3a\u5b89\u5168\u5c42\u5728\u521d\u59cb\u5316\u4e0e\u8fdc\u7a0b\u8ba1\u7b97\u673a\u7684\u534f\u5546\u65f6\u9047\u5230\u4e00\u4e2a\u5904\u7406\u9519\u8bef\u3002"}
+{"connected": false, "elapsed": 65.08}
+{"hangup_code": 0}
+Verified system Connected: False
+Restored original stopped PolicyAgent state.
+Test complete.

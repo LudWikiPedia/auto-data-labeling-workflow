@@ -1,0 +1,2415 @@
+{
+ "generatedAt": "2026-11-05T10:13:04+00:00",
+ "readOnly": true,
+ "projects": [
+  {
+   "projectId": 60,
+   "name": "3D-C1UL-3验-1027",
+   "annotationType": "LIDAR_FUSION",
+   "batches": [
+    {
+     "id": 97,
+     "name": "1103正式任务"
+    },
+    {
+     "id": 93,
+     "name": "1104正式任务"
+    },
+    {
+     "id": 76,
+     "name": "1027正式任务"
+    },
+    {
+     "id": 1,
+     "name": "初始化批次"
+    }
+   ],
+   "packets": [
+    {
+     "packetId": 18003,
+     "packetName": "3D-C1UL_00004C_202608131531_I_D_1f21cd7d-e6e5-4be7-8691-c73326c5ee08",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27506,
+       "recordId": 13609,
+       "frames": 20,
+       "bytesPerFrame": 25516836,
+       "firstFrame": "1786606355.200",
+       "lastFrame": "1786606374.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 25516836,
+     "estimateBytes": 510336720,
+     "status": null
+    },
+    {
+     "packetId": 18056,
+     "packetName": "3D-C1UL_00004C_202608151522_O_D_29b1faff-ed81-47d0-9a17-6c870463c984",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27490,
+       "recordId": 14430,
+       "frames": 20,
+       "bytesPerFrame": 31072997,
+       "firstFrame": "1786778572.200",
+       "lastFrame": "1786778591.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31072997,
+     "estimateBytes": 621459940,
+     "status": null
+    },
+    {
+     "packetId": 18062,
+     "packetName": "3D-C1UL_00004C_202608131635_I_D_f52dbc2a-336c-4def-af28-d17270bd73fb",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27517,
+       "recordId": 13204,
+       "frames": 20,
+       "bytesPerFrame": 25467400,
+       "firstFrame": "1786610179.200",
+       "lastFrame": "1786610198.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 25467400,
+     "estimateBytes": 509348000,
+     "status": null
+    },
+    {
+     "packetId": 18071,
+     "packetName": "3D-C1UL_00004C_202608111611_I_D_c3dae322-b254-4783-918a-c3e24b7a69bf",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27460,
+       "recordId": 14911,
+       "frames": 20,
+       "bytesPerFrame": 25047423,
+       "firstFrame": "1786435915.200",
+       "lastFrame": "1786435934.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 25047423,
+     "estimateBytes": 500948460,
+     "status": null
+    },
+    {
+     "packetId": 18081,
+     "packetName": "3D-C1UL_00004C_202608112034_O_D_ef75f6c9-ea93-41af-bbb0-14fc3633a5cc",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27514,
+       "recordId": 13266,
+       "frames": 20,
+       "bytesPerFrame": 26903839,
+       "firstFrame": "1786451722.200",
+       "lastFrame": "1786451741.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 26903839,
+     "estimateBytes": 538076780,
+     "status": null
+    },
+    {
+     "packetId": 18082,
+     "packetName": "3D-C1UL_00004C_202608151522_O_D_bb7a4134-1720-4b80-bc62-a4ee15e33063",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27516,
+       "recordId": 13210,
+       "frames": 20,
+       "bytesPerFrame": 31661976,
+       "firstFrame": "1786778592.200",
+       "lastFrame": "1786778611.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31661976,
+     "estimateBytes": 633239520,
+     "status": null
+    },
+    {
+     "packetId": 18097,
+     "packetName": "3D-C1UL_00004C_202608090747_O_P_924bd598-d27b-4236-9575-276f9056088f",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27495,
+       "recordId": 14435,
+       "frames": 20,
+       "bytesPerFrame": 32020628,
+       "firstFrame": "1786232886.200",
+       "lastFrame": "1786232905.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32020628,
+     "estimateBytes": 640412560,
+     "status": null
+    },
+    {
+     "packetId": 18148,
+     "packetName": "3D-C1UL_00004C_202608161631_I_D_ca38a055-8e7b-45fa-8fd6-2fd4b3b236dd",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27325,
+       "recordId": 14319,
+       "frames": 20,
+       "bytesPerFrame": 24550971,
+       "firstFrame": "1786869124.200",
+       "lastFrame": "1786869143.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 24550971,
+     "estimateBytes": 491019420,
+     "status": null
+    },
+    {
+     "packetId": 18162,
+     "packetName": "3D-C1UL_00004C_202608081524_I_D_50f92d77-3f94-4ab1-a2ba-2bbdb36221b4",
+     "batchId": 76,
+     "datasets": [
+      {
+       "datasetId": 27292,
+       "recordId": 14709,
+       "frames": 20,
+       "bytesPerFrame": 25501179,
+       "firstFrame": "1786173905.200",
+       "lastFrame": "1786173924.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 25501179,
+     "estimateBytes": 510023580,
+     "status": null
+    },
+    {
+     "packetId": 22498,
+     "packetName": "3D-C1UL_00004C_202607211033_O_P_996194ac-c3f3-4f1d-9bc3-4236c844f415",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34752,
+       "recordId": 17720,
+       "frames": 20,
+       "bytesPerFrame": 29265740,
+       "firstFrame": "1784601268.200",
+       "lastFrame": "1784601287.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29265740,
+     "estimateBytes": 585314800,
+     "status": null
+    },
+    {
+     "packetId": 22499,
+     "packetName": "3D-C1UL_00004C_202607190910_O_P_7ae14c6a-a33c-42bd-8258-7e1713e7a97a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34730,
+       "recordId": 17784,
+       "frames": 20,
+       "bytesPerFrame": 29296694,
+       "firstFrame": "1784423497.200",
+       "lastFrame": "1784423516.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29296694,
+     "estimateBytes": 585933880,
+     "status": null
+    },
+    {
+     "packetId": 22500,
+     "packetName": "3D-C1UL_00004C_202607230915_O_D_6fb68165-28c6-4f0b-9622-6a979e1aa627",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34725,
+       "recordId": 17887,
+       "frames": 20,
+       "bytesPerFrame": 30747651,
+       "firstFrame": "1784769368.200",
+       "lastFrame": "1784769387.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30747651,
+     "estimateBytes": 614953020,
+     "status": null
+    },
+    {
+     "packetId": 22502,
+     "packetName": "3D-C1UL_00004C_202607161719_O_D_09f1e42a-2c70-4e3f-b00c-08c9dde3f662",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34719,
+       "recordId": 17935,
+       "frames": 20,
+       "bytesPerFrame": 31076447,
+       "firstFrame": "1784193576.200",
+       "lastFrame": "1784193595.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31076447,
+     "estimateBytes": 621528940,
+     "status": null
+    },
+    {
+     "packetId": 22503,
+     "packetName": "3D-C1UL_00004C_202607220814_O_D_987588e5-ca63-4d50-8772-8f906e77153a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34716,
+       "recordId": 17949,
+       "frames": 20,
+       "bytesPerFrame": 30447681,
+       "firstFrame": "1784679295.200",
+       "lastFrame": "1784679314.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30447681,
+     "estimateBytes": 608953620,
+     "status": null
+    },
+    {
+     "packetId": 22504,
+     "packetName": "3D-C1UL_00004C_202607221653_O_P_edfa23bd-1b90-4659-a853-d099c69ce14a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34741,
+       "recordId": 17762,
+       "frames": 20,
+       "bytesPerFrame": 31250534,
+       "firstFrame": "1784710390.200",
+       "lastFrame": "1784710409.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31250534,
+     "estimateBytes": 625010680,
+     "status": null
+    },
+    {
+     "packetId": 22505,
+     "packetName": "3D-C1UL_00004C_202607220823_O_D_8a099a33-ccc3-4bc6-8684-e77917796366",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34737,
+       "recordId": 17779,
+       "frames": 20,
+       "bytesPerFrame": 29937283,
+       "firstFrame": "1784679845.200",
+       "lastFrame": "1784679864.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29937283,
+     "estimateBytes": 598745660,
+     "status": null
+    },
+    {
+     "packetId": 22508,
+     "packetName": "3D-C1UL_00004C_202607190910_O_P_fa5c812e-cd63-42e5-9893-b7dcd01d5bc6",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34723,
+       "recordId": 17899,
+       "frames": 20,
+       "bytesPerFrame": 29396456,
+       "firstFrame": "1784423477.200",
+       "lastFrame": "1784423496.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29396456,
+     "estimateBytes": 587929120,
+     "status": null
+    },
+    {
+     "packetId": 22509,
+     "packetName": "3D-C1UL_00004C_202607231003_O_D_4d51d3dc-eff1-43e7-8098-ed45145cb20e",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34720,
+       "recordId": 17929,
+       "frames": 20,
+       "bytesPerFrame": 31898934,
+       "firstFrame": "1784772288.200",
+       "lastFrame": "1784772307.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31898934,
+     "estimateBytes": 637978680,
+     "status": null
+    },
+    {
+     "packetId": 22510,
+     "packetName": "3D-C1UL_00004C_202607220823_O_D_a2eb941c-9af5-49c8-9425-fb735ca18677",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34707,
+       "recordId": 17998,
+       "frames": 20,
+       "bytesPerFrame": 29976967,
+       "firstFrame": "1784679865.200",
+       "lastFrame": "1784679884.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29976967,
+     "estimateBytes": 599539340,
+     "status": null
+    },
+    {
+     "packetId": 22511,
+     "packetName": "3D-C1UL_00004C_202607190910_O_P_78b04379-9cd1-411d-abb4-3408b7ddbd03",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34715,
+       "recordId": 17921,
+       "frames": 20,
+       "bytesPerFrame": 29225817,
+       "firstFrame": "1784423457.200",
+       "lastFrame": "1784423476.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29225817,
+     "estimateBytes": 584516340,
+     "status": null
+    },
+    {
+     "packetId": 22513,
+     "packetName": "3D-C1UL_00004C_202607161721_O_D_61ce4410-4fd5-4445-8418-6a6201a59516",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34711,
+       "recordId": 17976,
+       "frames": 20,
+       "bytesPerFrame": 31523965,
+       "firstFrame": "1784193723.200",
+       "lastFrame": "1784193742.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31523965,
+     "estimateBytes": 630479300,
+     "status": null
+    },
+    {
+     "packetId": 22514,
+     "packetName": "3D-C1UL_00004C_202607221850_I_D_237f091a-fe7b-472a-87b3-297c9748acb7",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34729,
+       "recordId": 17856,
+       "frames": 20,
+       "bytesPerFrame": 25571344,
+       "firstFrame": "1784717469.200",
+       "lastFrame": "1784717488.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 25571344,
+     "estimateBytes": 511426880,
+     "status": null
+    },
+    {
+     "packetId": 22515,
+     "packetName": "3D-C1UL_00004C_202607231003_O_D_a3bba0dc-ef74-4f51-b007-52989ff58d52",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34724,
+       "recordId": 17896,
+       "frames": 20,
+       "bytesPerFrame": 32425400,
+       "firstFrame": "1784772268.200",
+       "lastFrame": "1784772287.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32425400,
+     "estimateBytes": 648508000,
+     "status": null
+    },
+    {
+     "packetId": 22517,
+     "packetName": "3D-C1UL_00004C_202607200851_O_P_ed09b590-c3d0-462d-a28e-ccf1e3473ee5",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34717,
+       "recordId": 17888,
+       "frames": 20,
+       "bytesPerFrame": 30576788,
+       "firstFrame": "1784508725.200",
+       "lastFrame": "1784508744.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30576788,
+     "estimateBytes": 611535760,
+     "status": null
+    },
+    {
+     "packetId": 22518,
+     "packetName": "3D-C1UL_00004C_202607161721_O_D_6d0f5a2e-7189-468f-aa5a-7105715cfa09",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34714,
+       "recordId": 17957,
+       "frames": 20,
+       "bytesPerFrame": 30895517,
+       "firstFrame": "1784193703.200",
+       "lastFrame": "1784193722.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30895517,
+     "estimateBytes": 617910340,
+     "status": null
+    },
+    {
+     "packetId": 22520,
+     "packetName": "3D-C1UL_00004C_202607221850_I_D_0918e3a2-0500-4458-bd7c-38b4ae90749c",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34710,
+       "recordId": 18029,
+       "frames": 20,
+       "bytesPerFrame": 26345367,
+       "firstFrame": "1784717489.200",
+       "lastFrame": "1784717508.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 26345367,
+     "estimateBytes": 526907340,
+     "status": null
+    },
+    {
+     "packetId": 22521,
+     "packetName": "3D-C1UL_00004C_202607231003_O_D_e28204c3-e89b-442a-b45f-d46ef2facbbd",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34709,
+       "recordId": 17982,
+       "frames": 20,
+       "bytesPerFrame": 31405928,
+       "firstFrame": "1784772248.200",
+       "lastFrame": "1784772267.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31405928,
+     "estimateBytes": 628118560,
+     "status": null
+    },
+    {
+     "packetId": 22523,
+     "packetName": "3D-C1UL_00004C_202607182100_O_P_0c003450-83b8-43d1-a2ab-b04407121d92",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34718,
+       "recordId": 17946,
+       "frames": 20,
+       "bytesPerFrame": 26033089,
+       "firstFrame": "1784379625.200",
+       "lastFrame": "1784379644.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 26033089,
+     "estimateBytes": 520661780,
+     "status": null
+    },
+    {
+     "packetId": 22525,
+     "packetName": "3D-C1UL_00004C_202607211033_O_P_bb8d587a-0204-44db-8cce-a285856c674c",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34751,
+       "recordId": 17725,
+       "frames": 20,
+       "bytesPerFrame": 29709881,
+       "firstFrame": "1784601248.200",
+       "lastFrame": "1784601267.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29709881,
+     "estimateBytes": 594197620,
+     "status": null
+    },
+    {
+     "packetId": 22527,
+     "packetName": "3D-C1UL_00004C_202607221653_O_P_c356f437-1210-4a80-9ab6-fba724f84ccc",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34747,
+       "recordId": 17715,
+       "frames": 20,
+       "bytesPerFrame": 30901491,
+       "firstFrame": "1784710410.200",
+       "lastFrame": "1784710429.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30901491,
+     "estimateBytes": 618029820,
+     "status": null
+    },
+    {
+     "packetId": 22528,
+     "packetName": "3D-C1UL_00004C_202607211033_O_P_a92142f6-ab0b-4f4a-b8d3-ae755ed34df3",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34744,
+       "recordId": 17772,
+       "frames": 20,
+       "bytesPerFrame": 29891673,
+       "firstFrame": "1784601228.200",
+       "lastFrame": "1784601247.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29891673,
+     "estimateBytes": 597833460,
+     "status": null
+    },
+    {
+     "packetId": 22529,
+     "packetName": "3D-C1UL_00004C_202607182100_O_P_22661913-647d-4954-a8ba-7602c6197f6f",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34740,
+       "recordId": 17777,
+       "frames": 20,
+       "bytesPerFrame": 26221787,
+       "firstFrame": "1784379645.200",
+       "lastFrame": "1784379664.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 26221787,
+     "estimateBytes": 524435740,
+     "status": null
+    },
+    {
+     "packetId": 22530,
+     "packetName": "3D-C1UL_00004C_202607161358_O_P_535e24fb-3228-4635-9788-960c93cfc2e1",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34736,
+       "recordId": 17790,
+       "frames": 20,
+       "bytesPerFrame": 31760574,
+       "firstFrame": "1784181538.200",
+       "lastFrame": "1784181557.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31760574,
+     "estimateBytes": 635211480,
+     "status": null
+    },
+    {
+     "packetId": 22531,
+     "packetName": "3D-C1UL_00004C_202607220826_O_D_f9c2ff5c-fdaa-4a32-8ba6-26ac9dbf9320",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34732,
+       "recordId": 17842,
+       "frames": 20,
+       "bytesPerFrame": 30097620,
+       "firstFrame": "1784680059.200",
+       "lastFrame": "1784680078.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30097620,
+     "estimateBytes": 601952400,
+     "status": null
+    },
+    {
+     "packetId": 22532,
+     "packetName": "3D-C1UL_00004C_202607220818_O_D_51cbcf25-5867-4e3d-a608-323588dbd69a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34727,
+       "recordId": 17869,
+       "frames": 20,
+       "bytesPerFrame": 29719748,
+       "firstFrame": "1784679563.200",
+       "lastFrame": "1784679582.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29719748,
+     "estimateBytes": 594394960,
+     "status": null
+    },
+    {
+     "packetId": 22533,
+     "packetName": "3D-C1UL_00004C_202607240844_O_D_69c97b94-2e4a-4364-af35-263801c0dfc6",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34755,
+       "recordId": 17679,
+       "frames": 20,
+       "bytesPerFrame": 31874183,
+       "firstFrame": "1784853886.200",
+       "lastFrame": "1784853905.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31874183,
+     "estimateBytes": 637483660,
+     "status": null
+    },
+    {
+     "packetId": 22534,
+     "packetName": "3D-C1UL_00004C_202607221625_O_D_4e7a2cc3-2710-4918-b57f-a07025e4136a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34753,
+       "recordId": 17714,
+       "frames": 20,
+       "bytesPerFrame": 32519606,
+       "firstFrame": "1784708739.200",
+       "lastFrame": "1784708758.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32519606,
+     "estimateBytes": 650392120,
+     "status": null
+    },
+    {
+     "packetId": 22536,
+     "packetName": "3D-C1UL_00004C_202607190908_O_P_0d021f68-8a6d-472e-b9ac-863c47ce8d65",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34749,
+       "recordId": 17753,
+       "frames": 20,
+       "bytesPerFrame": 29394397,
+       "firstFrame": "1784423383.200",
+       "lastFrame": "1784423402.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29394397,
+     "estimateBytes": 587887940,
+     "status": null
+    },
+    {
+     "packetId": 22537,
+     "packetName": "3D-C1UL_00004C_202607220828_O_D_f3e59948-9525-4d04-8052-7144bcdd1eac",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34746,
+       "recordId": 17761,
+       "frames": 20,
+       "bytesPerFrame": 29992356,
+       "firstFrame": "1784680145.200",
+       "lastFrame": "1784680164.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29992356,
+     "estimateBytes": 599847120,
+     "status": null
+    },
+    {
+     "packetId": 22538,
+     "packetName": "3D-C1UL_00004C_202607240846_O_D_ec655358-f3f3-4615-9905-d515f6748a60",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34742,
+       "recordId": 17913,
+       "frames": 20,
+       "bytesPerFrame": 30830093,
+       "firstFrame": "1784854051.200",
+       "lastFrame": "1784854070.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30830093,
+     "estimateBytes": 616601860,
+     "status": null
+    },
+    {
+     "packetId": 22539,
+     "packetName": "3D-C1UL_00004C_202607220818_O_D_1708623b-281a-44d2-9b59-469f523673c7",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34738,
+       "recordId": 17782,
+       "frames": 20,
+       "bytesPerFrame": 28683663,
+       "firstFrame": "1784679583.200",
+       "lastFrame": "1784679602.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 28683663,
+     "estimateBytes": 573673260,
+     "status": null
+    },
+    {
+     "packetId": 22540,
+     "packetName": "3D-C1UL_00004C_202607190908_O_P_9aa965b6-f412-4057-969f-425d8b90442d",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34734,
+       "recordId": 17883,
+       "frames": 20,
+       "bytesPerFrame": 29390552,
+       "firstFrame": "1784423343.200",
+       "lastFrame": "1784423362.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29390552,
+     "estimateBytes": 587811040,
+     "status": null
+    },
+    {
+     "packetId": 22542,
+     "packetName": "3D-C1UL_00004C_202607220828_O_D_2544e050-9450-4a12-be07-c0fe40927fe8",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34726,
+       "recordId": 17871,
+       "frames": 20,
+       "bytesPerFrame": 32316973,
+       "firstFrame": "1784680185.200",
+       "lastFrame": "1784680204.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32316973,
+     "estimateBytes": 646339460,
+     "status": null
+    },
+    {
+     "packetId": 22543,
+     "packetName": "3D-C1UL_00004C_202607200851_O_P_dfbb25f1-b46a-42df-8c8d-ee11649b9f61",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34748,
+       "recordId": 17752,
+       "frames": 20,
+       "bytesPerFrame": 30701692,
+       "firstFrame": "1784508745.200",
+       "lastFrame": "1784508764.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30701692,
+     "estimateBytes": 614033840,
+     "status": null
+    },
+    {
+     "packetId": 22544,
+     "packetName": "3D-C1UL_00004C_202607240849_O_D_48b26838-e99d-4246-a819-154a47c9d6e4",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34745,
+       "recordId": 17769,
+       "frames": 20,
+       "bytesPerFrame": 31146464,
+       "firstFrame": "1784854188.200",
+       "lastFrame": "1784854207.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31146464,
+     "estimateBytes": 622929280,
+     "status": null
+    },
+    {
+     "packetId": 22545,
+     "packetName": "3D-C1UL_00004C_202607230853_O_D_bfe98075-6978-4271-b000-a78406ea5e45",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34743,
+       "recordId": 17796,
+       "frames": 20,
+       "bytesPerFrame": 32831422,
+       "firstFrame": "1784768074.200",
+       "lastFrame": "1784768093.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32831422,
+     "estimateBytes": 656628440,
+     "status": null
+    },
+    {
+     "packetId": 22546,
+     "packetName": "3D-C1UL_00004C_202607190908_O_P_21d3c297-97eb-469c-a35a-66096b659128",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34739,
+       "recordId": 17780,
+       "frames": 20,
+       "bytesPerFrame": 29194548,
+       "firstFrame": "1784423323.200",
+       "lastFrame": "1784423342.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29194548,
+     "estimateBytes": 583890960,
+     "status": null
+    },
+    {
+     "packetId": 22548,
+     "packetName": "3D-C1UL_00004C_202607220828_O_D_3d2ac40a-2abc-48fe-81ed-ee5a86a3b962",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34674,
+       "recordId": 18198,
+       "frames": 20,
+       "bytesPerFrame": 30914237,
+       "firstFrame": "1784680165.200",
+       "lastFrame": "1784680184.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30914237,
+     "estimateBytes": 618284740,
+     "status": null
+    },
+    {
+     "packetId": 22549,
+     "packetName": "3D-C1UL_00004C_202607161719_O_D_fff76fa1-198e-48ed-a3de-f2f88630e4c1",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34666,
+       "recordId": 18127,
+       "frames": 20,
+       "bytesPerFrame": 32017568,
+       "firstFrame": "1784193596.200",
+       "lastFrame": "1784193615.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32017568,
+     "estimateBytes": 640351360,
+     "status": null
+    },
+    {
+     "packetId": 22550,
+     "packetName": "3D-C1UL_00004C_202607240852_O_D_c8131ef3-91b2-4cf7-868e-4caf76b0a343",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34662,
+       "recordId": 18251,
+       "frames": 20,
+       "bytesPerFrame": 31595738,
+       "firstFrame": "1784854375.200",
+       "lastFrame": "1784854394.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31595738,
+     "estimateBytes": 631914760,
+     "status": null
+    },
+    {
+     "packetId": 22551,
+     "packetName": "3D-C1UL_00004C_202607230853_O_D_4734ef1a-74d7-42e7-a8b6-ca0c168a30ba",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34658,
+       "recordId": 18260,
+       "frames": 20,
+       "bytesPerFrame": 33378891,
+       "firstFrame": "1784768054.200",
+       "lastFrame": "1784768073.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33378891,
+     "estimateBytes": 667577820,
+     "status": null
+    },
+    {
+     "packetId": 22552,
+     "packetName": "3D-C1UL_00004C_202607220814_O_D_8ab1f4ce-a141-41bb-aeef-db4351a70baa",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34699,
+       "recordId": 18028,
+       "frames": 20,
+       "bytesPerFrame": 29903024,
+       "firstFrame": "1784679315.200",
+       "lastFrame": "1784679334.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29903024,
+     "estimateBytes": 598060480,
+     "status": null
+    },
+    {
+     "packetId": 22553,
+     "packetName": "3D-C1UL_00004C_202607190910_O_P_d0023587-4121-43b7-9b58-c0d45c27341a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34694,
+       "recordId": 18087,
+       "frames": 20,
+       "bytesPerFrame": 29504110,
+       "firstFrame": "1784423437.200",
+       "lastFrame": "1784423456.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29504110,
+     "estimateBytes": 590082200,
+     "status": null
+    },
+    {
+     "packetId": 22555,
+     "packetName": "3D-C1UL_00004C_202607161719_O_D_fcac3bf7-e051-40e2-9d00-0f64150675b7",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34684,
+       "recordId": 18175,
+       "frames": 20,
+       "bytesPerFrame": 31500028,
+       "firstFrame": "1784193616.200",
+       "lastFrame": "1784193635.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31500028,
+     "estimateBytes": 630000560,
+     "status": null
+    },
+    {
+     "packetId": 22557,
+     "packetName": "3D-C1UL_00004C_202607230853_O_D_02aa1d89-b619-4418-ac73-9dfe12969a4a",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34676,
+       "recordId": 18173,
+       "frames": 20,
+       "bytesPerFrame": 33850395,
+       "firstFrame": "1784768094.200",
+       "lastFrame": "1784768113.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33850395,
+     "estimateBytes": 677007900,
+     "status": null
+    },
+    {
+     "packetId": 22558,
+     "packetName": "3D-C1UL_00004C_202607230909_O_D_d14af791-4ac2-4b37-b38c-1df01cd51c71",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34671,
+       "recordId": 18232,
+       "frames": 20,
+       "bytesPerFrame": 32327937,
+       "firstFrame": "1784768991.200",
+       "lastFrame": "1784769010.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32327937,
+     "estimateBytes": 646558740,
+     "status": null
+    },
+    {
+     "packetId": 22560,
+     "packetName": "3D-C1UL_00004C_202607221201_O_D_ee87670a-c5a0-4cdd-a2fd-421bb078673e",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34664,
+       "recordId": 18248,
+       "frames": 20,
+       "bytesPerFrame": 31392566,
+       "firstFrame": "1784692924.200",
+       "lastFrame": "1784692943.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31392566,
+     "estimateBytes": 627851320,
+     "status": null
+    },
+    {
+     "packetId": 22561,
+     "packetName": "3D-C1UL_00004C_202607221322_O_D_bcc4cbe9-7502-4216-a31d-94c76e3c4617",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34660,
+       "recordId": 18183,
+       "frames": 20,
+       "bytesPerFrame": 31594711,
+       "firstFrame": "1784697823.200",
+       "lastFrame": "1784697842.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31594711,
+     "estimateBytes": 631894220,
+     "status": null
+    },
+    {
+     "packetId": 22564,
+     "packetName": "3D-C1UL_00004C_202607221201_O_D_e0ae88e9-4100-45a3-abb0-886544908fb6",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34682,
+       "recordId": 18160,
+       "frames": 20,
+       "bytesPerFrame": 27845440,
+       "firstFrame": "1784692944.200",
+       "lastFrame": "1784692963.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 27845440,
+     "estimateBytes": 556908800,
+     "status": null
+    },
+    {
+     "packetId": 22569,
+     "packetName": "3D-C1UL_00004C_202607230900_O_D_b9801d05-dd7a-440c-a4a7-7d2fbab77b53",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34692,
+       "recordId": 18105,
+       "frames": 20,
+       "bytesPerFrame": 33159373,
+       "firstFrame": "1784768458.200",
+       "lastFrame": "1784768477.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33159373,
+     "estimateBytes": 663187460,
+     "status": null
+    },
+    {
+     "packetId": 22570,
+     "packetName": "3D-C1UL_00004C_202607230934_O_D_fdfc9580-848a-4404-8604-656741d8e897",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34697,
+       "recordId": 18079,
+       "frames": 20,
+       "bytesPerFrame": 31944566,
+       "firstFrame": "1784770477.200",
+       "lastFrame": "1784770496.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31944566,
+     "estimateBytes": 638891320,
+     "status": null
+    },
+    {
+     "packetId": 22572,
+     "packetName": "3D-C1UL_00004C_202607230911_O_D_2ef6ffc4-0fe9-4633-9a8e-bfeff20933cc",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34701,
+       "recordId": 18070,
+       "frames": 20,
+       "bytesPerFrame": 31850603,
+       "firstFrame": "1784769107.200",
+       "lastFrame": "1784769126.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31850603,
+     "estimateBytes": 637012060,
+     "status": null
+    },
+    {
+     "packetId": 22573,
+     "packetName": "3D-C1UL_00004C_202607230900_O_D_f2c7f705-bf73-454f-9cb3-69c3aa590000",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34702,
+       "recordId": 18065,
+       "frames": 20,
+       "bytesPerFrame": 33032416,
+       "firstFrame": "1784768438.200",
+       "lastFrame": "1784768457.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33032416,
+     "estimateBytes": 660648320,
+     "status": null
+    },
+    {
+     "packetId": 22576,
+     "packetName": "3D-C1UL_00004C_202607230903_O_D_10b1f338-fcec-4a2a-968c-07724e639207",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34705,
+       "recordId": 18004,
+       "frames": 20,
+       "bytesPerFrame": 32890475,
+       "firstFrame": "1784768626.200",
+       "lastFrame": "1784768645.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32890475,
+     "estimateBytes": 657809500,
+     "status": null
+    },
+    {
+     "packetId": 22579,
+     "packetName": "3D-C1UL_00004C_202607221204_O_D_23f7daaa-6577-4d48-b929-883e02e8db89",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34665,
+       "recordId": 18207,
+       "frames": 20,
+       "bytesPerFrame": 28098822,
+       "firstFrame": "1784693132.200",
+       "lastFrame": "1784693151.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 28098822,
+     "estimateBytes": 561976440,
+     "status": null
+    },
+    {
+     "packetId": 22582,
+     "packetName": "3D-C1UL_00004C_202607231005_O_D_d09c1f33-c6b3-407c-b388-ebcbabedb7e2",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34677,
+       "recordId": 18167,
+       "frames": 20,
+       "bytesPerFrame": 32665872,
+       "firstFrame": "1784772372.200",
+       "lastFrame": "1784772391.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32665872,
+     "estimateBytes": 653317440,
+     "status": null
+    },
+    {
+     "packetId": 22583,
+     "packetName": "3D-C1UL_00004C_202607230901_O_D_ba1f3c0a-0ad0-4e63-a376-863609868df8",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34681,
+       "recordId": 18111,
+       "frames": 20,
+       "bytesPerFrame": 34142262,
+       "firstFrame": "1784768553.200",
+       "lastFrame": "1784768572.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 34142262,
+     "estimateBytes": 682845240,
+     "status": null
+    },
+    {
+     "packetId": 22587,
+     "packetName": "3D-C1UL_00004C_202607231001_O_D_9eca8afc-ab9b-4a38-b04b-bc3f21178898",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34663,
+       "recordId": 18257,
+       "frames": 20,
+       "bytesPerFrame": 31580521,
+       "firstFrame": "1784772169.200",
+       "lastFrame": "1784772188.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31580521,
+     "estimateBytes": 631610420,
+     "status": null
+    },
+    {
+     "packetId": 22589,
+     "packetName": "3D-C1UL_00004C_202607230911_O_D_6d1e232a-c65d-47a9-bbe7-860e6bf083e8",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34693,
+       "recordId": 18106,
+       "frames": 20,
+       "bytesPerFrame": 31403002,
+       "firstFrame": "1784769127.200",
+       "lastFrame": "1784769146.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31403002,
+     "estimateBytes": 628060040,
+     "status": null
+    },
+    {
+     "packetId": 22590,
+     "packetName": "3D-C1UL_00004C_202607231001_O_D_1fbaecf9-5aaf-414a-8338-bac25b0d9516",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34688,
+       "recordId": 18094,
+       "frames": 20,
+       "bytesPerFrame": 31406673,
+       "firstFrame": "1784772089.200",
+       "lastFrame": "1784772108.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31406673,
+     "estimateBytes": 628133460,
+     "status": null
+    },
+    {
+     "packetId": 22591,
+     "packetName": "3D-C1UL_00004C_202607221322_O_D_f3e28f00-03f1-4403-95ad-4140da4a0ddf",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34683,
+       "recordId": 18158,
+       "frames": 20,
+       "bytesPerFrame": 32134281,
+       "firstFrame": "1784697863.200",
+       "lastFrame": "1784697882.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32134281,
+     "estimateBytes": 642685620,
+     "status": null
+    },
+    {
+     "packetId": 22593,
+     "packetName": "3D-C1UL_00004C_202607230909_O_D_b813136f-152e-400f-8f55-c4163bd553bd",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34675,
+       "recordId": 18180,
+       "frames": 20,
+       "bytesPerFrame": 32732035,
+       "firstFrame": "1784769031.200",
+       "lastFrame": "1784769050.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32732035,
+     "estimateBytes": 654640700,
+     "status": null
+    },
+    {
+     "packetId": 22594,
+     "packetName": "3D-C1UL_00004C_202607230913_O_D_06388f11-e203-4577-bc37-df8cbc231138",
+     "batchId": 93,
+     "datasets": [
+      {
+       "datasetId": 34672,
+       "recordId": 18228,
+       "frames": 20,
+       "bytesPerFrame": 32247892,
+       "firstFrame": "1784769254.200",
+       "lastFrame": "1784769273.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32247892,
+     "estimateBytes": 644957840,
+     "status": null
+    },
+    {
+     "packetId": 23204,
+     "packetName": "3D-C1UL_00004C_202607291645_O_D_0f339d8c-a9dd-4927-bb5c-dffed5dd50fe",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35897,
+       "recordId": 18899,
+       "frames": 20,
+       "bytesPerFrame": 31615687,
+       "firstFrame": "1785314750.200",
+       "lastFrame": "1785314769.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31615687,
+     "estimateBytes": 632313740,
+     "status": null
+    },
+    {
+     "packetId": 23205,
+     "packetName": "3D-C1UL_00004C_202607291737_O_D_a2a4b459-78c3-45d0-abb7-960af91bd857",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35903,
+       "recordId": 18890,
+       "frames": 20,
+       "bytesPerFrame": 30353654,
+       "firstFrame": "1785317888.200",
+       "lastFrame": "1785317907.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30353654,
+     "estimateBytes": 607073080,
+     "status": null
+    },
+    {
+     "packetId": 23208,
+     "packetName": "3D-C1UL_00004C_202607242026_O_P_74c06798-d92c-4c17-a928-0a6d6c2dc9e7",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35921,
+       "recordId": 18770,
+       "frames": 20,
+       "bytesPerFrame": 24501582,
+       "firstFrame": "1784896029.200",
+       "lastFrame": "1784896048.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 24501582,
+     "estimateBytes": 490031640,
+     "status": null
+    },
+    {
+     "packetId": 23220,
+     "packetName": "3D-C1UL_00004C_202607240922_O_DE_eada14aa-4da8-4fa7-8383-6b05cd32e44c",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35876,
+       "recordId": 19090,
+       "frames": 20,
+       "bytesPerFrame": 32115230,
+       "firstFrame": "1784856242.200",
+       "lastFrame": "1784856261.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32115230,
+     "estimateBytes": 642304600,
+     "status": null
+    },
+    {
+     "packetId": 23243,
+     "packetName": "3D-C1UL_00004C_202607291629_O_D_4c26cbc8-f9a2-4dc6-b6b6-51f3bf5da8a2",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35895,
+       "recordId": 18940,
+       "frames": 20,
+       "bytesPerFrame": 32560813,
+       "firstFrame": "1785313818.200",
+       "lastFrame": "1785313837.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32560813,
+     "estimateBytes": 651216260,
+     "status": null
+    },
+    {
+     "packetId": 23245,
+     "packetName": "3D-C1UL_00004C_202607240922_O_DE_bd6161cd-6aaa-4ce1-82ca-dafa0daf5890",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35907,
+       "recordId": 18862,
+       "frames": 20,
+       "bytesPerFrame": 32470138,
+       "firstFrame": "1784856202.200",
+       "lastFrame": "1784856221.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32470138,
+     "estimateBytes": 649402760,
+     "status": null
+    },
+    {
+     "packetId": 23246,
+     "packetName": "3D-C1UL_00004C_202607291730_O_D_3b042b02-c055-49f0-a1f1-41db2dc90cf3",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35913,
+       "recordId": 18819,
+       "frames": 20,
+       "bytesPerFrame": 29680952,
+       "firstFrame": "1785317422.200",
+       "lastFrame": "1785317441.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29680952,
+     "estimateBytes": 593619040,
+     "status": null
+    },
+    {
+     "packetId": 23248,
+     "packetName": "3D-C1UL_00004C_202607291629_O_D_1add655a-68c3-4134-b21e-fd23f687d149",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35924,
+       "recordId": 18745,
+       "frames": 20,
+       "bytesPerFrame": 31032371,
+       "firstFrame": "1785313798.200",
+       "lastFrame": "1785313817.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31032371,
+     "estimateBytes": 620647420,
+     "status": null
+    },
+    {
+     "packetId": 23263,
+     "packetName": "3D-C1UL_00004C_202607271158_O_P_92792c08-d313-4eca-8ec8-010b2e32a302",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35892,
+       "recordId": 18984,
+       "frames": 20,
+       "bytesPerFrame": 32083728,
+       "firstFrame": "1785124731.200",
+       "lastFrame": "1785124750.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32083728,
+     "estimateBytes": 641674560,
+     "status": null
+    },
+    {
+     "packetId": 23264,
+     "packetName": "3D-C1UL_00004C_202607240908_O_DE_501776b9-c885-4c5a-a6b7-6acd1ca51da6",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35898,
+       "recordId": 18864,
+       "frames": 20,
+       "bytesPerFrame": 32218956,
+       "firstFrame": "1784855340.200",
+       "lastFrame": "1784855359.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32218956,
+     "estimateBytes": 644379120,
+     "status": null
+    },
+    {
+     "packetId": 23267,
+     "packetName": "3D-C1UL_00004C_202607271825_O_P_6e549493-8a37-4edf-afce-78f29929b4b2",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35915,
+       "recordId": 18806,
+       "frames": 20,
+       "bytesPerFrame": 29936929,
+       "firstFrame": "1785147987.200",
+       "lastFrame": "1785148006.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 29936929,
+     "estimateBytes": 598738580,
+     "status": null
+    },
+    {
+     "packetId": 23268,
+     "packetName": "3D-C1UL_00004C_202607240925_O_DE_82b74a98-72a6-49c5-b72d-1c6fb445ad96",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35922,
+       "recordId": 18756,
+       "frames": 20,
+       "bytesPerFrame": 32644688,
+       "firstFrame": "1784856332.200",
+       "lastFrame": "1784856351.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32644688,
+     "estimateBytes": 652893760,
+     "status": null
+    },
+    {
+     "packetId": 23287,
+     "packetName": "3D-C1UL_00004C_202607271827_O_P_4dd2c866-f543-4577-8793-7fb8af7d621b",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35919,
+       "recordId": 18782,
+       "frames": 20,
+       "bytesPerFrame": 30213882,
+       "firstFrame": "1785148068.200",
+       "lastFrame": "1785148087.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30213882,
+     "estimateBytes": 604277640,
+     "status": null
+    },
+    {
+     "packetId": 23308,
+     "packetName": "3D-C1UL_00004C_202607240908_O_DE_d593079f-42b7-4e0e-bd84-d70bbf7a6d3a",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35927,
+       "recordId": 18718,
+       "frames": 20,
+       "bytesPerFrame": 32966169,
+       "firstFrame": "1784855360.200",
+       "lastFrame": "1784855379.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32966169,
+     "estimateBytes": 659323380,
+     "status": null
+    },
+    {
+     "packetId": 23309,
+     "packetName": "3D-C1UL_00004C_202607240919_O_DE_44ba3b53-51da-4dc1-8113-59300aa5c224",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35928,
+       "recordId": 18719,
+       "frames": 20,
+       "bytesPerFrame": 32459860,
+       "firstFrame": "1784856069.200",
+       "lastFrame": "1784856088.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32459860,
+     "estimateBytes": 649197200,
+     "status": null
+    },
+    {
+     "packetId": 23312,
+     "packetName": "3D-C1UL_00004C_202607271200_O_P_19c0c37d-d6b5-4867-8f21-c06b0370ba44",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35939,
+       "recordId": 18652,
+       "frames": 20,
+       "bytesPerFrame": 31598440,
+       "firstFrame": "1785124873.200",
+       "lastFrame": "1785124892.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31598440,
+     "estimateBytes": 631968800,
+     "status": null
+    },
+    {
+     "packetId": 23313,
+     "packetName": "3D-C1UL_00004C_202607290846_O_D_17cff3fe-a92e-4631-bbfe-4175b1d68583",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35943,
+       "recordId": 18611,
+       "frames": 20,
+       "bytesPerFrame": 31706772,
+       "firstFrame": "1785285987.200",
+       "lastFrame": "1785286006.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31706772,
+     "estimateBytes": 634135440,
+     "status": null
+    },
+    {
+     "packetId": 23317,
+     "packetName": "3D-C1UL_00004C_202607271136_O_P_c16f4f2a-be83-4db0-99c6-582af3399121",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35959,
+       "recordId": 18493,
+       "frames": 20,
+       "bytesPerFrame": 31468398,
+       "firstFrame": "1785123471.200",
+       "lastFrame": "1785123490.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31468398,
+     "estimateBytes": 629367960,
+     "status": null
+    },
+    {
+     "packetId": 23318,
+     "packetName": "3D-C1UL_00004C_202607271158_O_P_1b6a9150-6d94-4a0b-89ba-58e70088e924",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35963,
+       "recordId": 18485,
+       "frames": 20,
+       "bytesPerFrame": 31580544,
+       "firstFrame": "1785124711.200",
+       "lastFrame": "1785124730.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31580544,
+     "estimateBytes": 631610880,
+     "status": null
+    },
+    {
+     "packetId": 23320,
+     "packetName": "3D-C1UL_00004C_202607240908_O_DE_9fbb1ecf-6ecd-4187-ae25-7ac2241c0a35",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35971,
+       "recordId": 18345,
+       "frames": 20,
+       "bytesPerFrame": 32460125,
+       "firstFrame": "1784855380.200",
+       "lastFrame": "1784855399.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32460125,
+     "estimateBytes": 649202500,
+     "status": null
+    },
+    {
+     "packetId": 23324,
+     "packetName": "3D-C1UL_00004C_202607280826_O_P_b91aa99b-dfc5-4d86-abe3-cae4e7f6dd1e",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35987,
+       "recordId": 18330,
+       "frames": 20,
+       "bytesPerFrame": 33520669,
+       "firstFrame": "1785198427.200",
+       "lastFrame": "1785198446.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33520669,
+     "estimateBytes": 670413380,
+     "status": null
+    },
+    {
+     "packetId": 23327,
+     "packetName": "3D-C1UL_00004C_202607270918_O_P_c8482e27-99ae-4921-8ce2-8f012e0ae483",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 36000,
+       "recordId": 18287,
+       "frames": 20,
+       "bytesPerFrame": 30893760,
+       "firstFrame": "1785115151.200",
+       "lastFrame": "1785115170.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30893760,
+     "estimateBytes": 617875200,
+     "status": null
+    },
+    {
+     "packetId": 23332,
+     "packetName": "3D-C1UL_00004C_202607271028_O_P_a39a4e7f-d7a4-4b9d-836d-a1dd59611379",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35940,
+       "recordId": 18649,
+       "frames": 20,
+       "bytesPerFrame": 30372684,
+       "firstFrame": "1785119358.200",
+       "lastFrame": "1785119377.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30372684,
+     "estimateBytes": 607453680,
+     "status": null
+    },
+    {
+     "packetId": 23335,
+     "packetName": "3D-C1UL_00004C_202607251656_O_P_79f6b443-b710-4507-bb00-e4143071c909",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35952,
+       "recordId": 18530,
+       "frames": 20,
+       "bytesPerFrame": 31964465,
+       "firstFrame": "1784969784.199",
+       "lastFrame": "1784969803.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31964465,
+     "estimateBytes": 639289300,
+     "status": null
+    },
+    {
+     "packetId": 23341,
+     "packetName": "3D-C1UL_00004C_202607271017_O_P_dbfe4a3d-c53b-47bd-8a7c-d27f4bdc4cd0",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35976,
+       "recordId": 18359,
+       "frames": 20,
+       "bytesPerFrame": 30700650,
+       "firstFrame": "1785118712.200",
+       "lastFrame": "1785118731.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30700650,
+     "estimateBytes": 614013000,
+     "status": null
+    },
+    {
+     "packetId": 23343,
+     "packetName": "3D-C1UL_00004C_202607271308_O_P_d125751a-93ee-488a-ac10-18748f061653",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35984,
+       "recordId": 18341,
+       "frames": 20,
+       "bytesPerFrame": 32502439,
+       "firstFrame": "1785128946.200",
+       "lastFrame": "1785128965.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32502439,
+     "estimateBytes": 650048780,
+     "status": null
+    },
+    {
+     "packetId": 23345,
+     "packetName": "3D-C1UL_00004C_202607271302_O_P_f02063cf-e847-41b8-8269-9d23231ca25f",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35989,
+       "recordId": 18322,
+       "frames": 20,
+       "bytesPerFrame": 32166900,
+       "firstFrame": "1785128602.200",
+       "lastFrame": "1785128621.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32166900,
+     "estimateBytes": 643338000,
+     "status": null
+    },
+    {
+     "packetId": 23346,
+     "packetName": "3D-C1UL_00004C_202607270918_O_P_9abe1abc-f63e-407c-bfa6-7b5cdd681b56",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35993,
+       "recordId": 18314,
+       "frames": 20,
+       "bytesPerFrame": 30663621,
+       "firstFrame": "1785115131.200",
+       "lastFrame": "1785115150.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30663621,
+     "estimateBytes": 613272420,
+     "status": null
+    },
+    {
+     "packetId": 23348,
+     "packetName": "3D-C1UL_00004C_202607271308_O_P_3c13372b-fcac-488b-88f5-c3244c335a1a",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 36001,
+       "recordId": 18285,
+       "frames": 20,
+       "bytesPerFrame": 32792440,
+       "firstFrame": "1785128966.200",
+       "lastFrame": "1785128985.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32792440,
+     "estimateBytes": 655848800,
+     "status": null
+    },
+    {
+     "packetId": 23349,
+     "packetName": "3D-C1UL_00004C_202607272041_O_P_b39892aa-2e10-441d-93bf-2e19aad41abd",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35930,
+       "recordId": 18679,
+       "frames": 20,
+       "bytesPerFrame": 24859431,
+       "firstFrame": "1785156148.200",
+       "lastFrame": "1785156167.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 24859431,
+     "estimateBytes": 497188620,
+     "status": null
+    },
+    {
+     "packetId": 23351,
+     "packetName": "3D-C1UL_00004C_202607241236_O_D_4056313c-a315-48a8-9572-bcb35f1a3a7e",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35938,
+       "recordId": 18660,
+       "frames": 20,
+       "bytesPerFrame": 32342263,
+       "firstFrame": "1784867810.200",
+       "lastFrame": "1784867829.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32342263,
+     "estimateBytes": 646845260,
+     "status": null
+    },
+    {
+     "packetId": 23355,
+     "packetName": "3D-C1UL_00004C_202607271147_O_P_508371b4-91b3-4a31-b0b2-5f622cc59994",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35954,
+       "recordId": 18538,
+       "frames": 20,
+       "bytesPerFrame": 32567633,
+       "firstFrame": "1785124065.200",
+       "lastFrame": "1785124084.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32567633,
+     "estimateBytes": 651352660,
+     "status": null
+    },
+    {
+     "packetId": 23360,
+     "packetName": "3D-C1UL_00004C_202607241238_O_D_dfc3406c-d217-4cfe-85e5-b24ec52712c6",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35974,
+       "recordId": 18364,
+       "frames": 20,
+       "bytesPerFrame": 32364912,
+       "firstFrame": "1784867968.200",
+       "lastFrame": "1784867987.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32364912,
+     "estimateBytes": 647298240,
+     "status": null
+    },
+    {
+     "packetId": 23361,
+     "packetName": "3D-C1UL_00004C_202607271147_O_P_2a57cbfa-2af5-47c2-a4d4-c03972b66642",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35977,
+       "recordId": 18357,
+       "frames": 20,
+       "bytesPerFrame": 32702796,
+       "firstFrame": "1785124025.200",
+       "lastFrame": "1785124044.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32702796,
+     "estimateBytes": 654055920,
+     "status": null
+    },
+    {
+     "packetId": 23363,
+     "packetName": "3D-C1UL_00004C_202607270906_O_P_7640e891-5d7a-4216-afff-2233439ecd37",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35985,
+       "recordId": 18336,
+       "frames": 20,
+       "bytesPerFrame": 31852674,
+       "firstFrame": "1785114458.200",
+       "lastFrame": "1785114477.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31852674,
+     "estimateBytes": 637053480,
+     "status": null
+    },
+    {
+     "packetId": 23365,
+     "packetName": "3D-C1UL_00004C_202607271317_O_P_cec50e80-da95-4150-9cf4-e2d444074c52",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35995,
+       "recordId": 18307,
+       "frames": 20,
+       "bytesPerFrame": 31458739,
+       "firstFrame": "1785129498.200",
+       "lastFrame": "1785129517.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31458739,
+     "estimateBytes": 629174780,
+     "status": null
+    },
+    {
+     "packetId": 23366,
+     "packetName": "3D-C1UL_00004C_202607271030_O_P_b17647c4-f240-4ef8-95d4-474843dd1e8d",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35999,
+       "recordId": 18299,
+       "frames": 20,
+       "bytesPerFrame": 30239722,
+       "firstFrame": "1785119450.200",
+       "lastFrame": "1785119469.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 30239722,
+     "estimateBytes": 604794440,
+     "status": null
+    },
+    {
+     "packetId": 23367,
+     "packetName": "3D-C1UL_00004C_202607270944_O_P_6e8e8dd7-5438-44f8-8d8b-c8d33ff8805e",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 36002,
+       "recordId": 18284,
+       "frames": 20,
+       "bytesPerFrame": 32368860,
+       "firstFrame": "1785116704.200",
+       "lastFrame": "1785116723.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32368860,
+     "estimateBytes": 647377200,
+     "status": null
+    },
+    {
+     "packetId": 23372,
+     "packetName": "3D-C1UL_00004C_202607271317_O_P_6c26f2fe-f6a6-4321-80ab-10ff435574a2",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35945,
+       "recordId": 18588,
+       "frames": 20,
+       "bytesPerFrame": 31530711,
+       "firstFrame": "1785129478.200",
+       "lastFrame": "1785129497.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31530711,
+     "estimateBytes": 630614220,
+     "status": null
+    },
+    {
+     "packetId": 23375,
+     "packetName": "3D-C1UL_00004C_202607271133_O_P_8607d5e3-294b-422e-b9b7-3d595d8177b9",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35957,
+       "recordId": 18533,
+       "frames": 20,
+       "bytesPerFrame": 31588137,
+       "firstFrame": "1785123264.200",
+       "lastFrame": "1785123283.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31588137,
+     "estimateBytes": 631762740,
+     "status": null
+    },
+    {
+     "packetId": 23377,
+     "packetName": "3D-C1UL_00004C_202607280821_O_P_a02fbf16-0a54-45df-801d-bbb915e18766",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35966,
+       "recordId": 18362,
+       "frames": 20,
+       "bytesPerFrame": 32257023,
+       "firstFrame": "1785198096.200",
+       "lastFrame": "1785198115.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32257023,
+     "estimateBytes": 645140460,
+     "status": null
+    },
+    {
+     "packetId": 23378,
+     "packetName": "3D-C1UL_00004C_202607271141_O_P_40b3a303-b50a-44c6-86da-400ca362336d",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35969,
+       "recordId": 18401,
+       "frames": 20,
+       "bytesPerFrame": 32212019,
+       "firstFrame": "1785123708.200",
+       "lastFrame": "1785123727.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 32212019,
+     "estimateBytes": 644240380,
+     "status": null
+    },
+    {
+     "packetId": 23379,
+     "packetName": "3D-C1UL_00004C_202607241232_O_P_f10b1104-5acf-469d-bb17-04e98ffadbed",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35973,
+       "recordId": 18389,
+       "frames": 20,
+       "bytesPerFrame": 33313334,
+       "firstFrame": "1784867570.200",
+       "lastFrame": "1784867589.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33313334,
+     "estimateBytes": 666266680,
+     "status": null
+    },
+    {
+     "packetId": 23380,
+     "packetName": "3D-C1UL_00004C_202607271151_O_P_83d8d2c6-2b6d-4274-8993-f9a3bbdd74f4",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35978,
+       "recordId": 18353,
+       "frames": 20,
+       "bytesPerFrame": 31809543,
+       "firstFrame": "1785124343.200",
+       "lastFrame": "1785124362.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31809543,
+     "estimateBytes": 636190860,
+     "status": null
+    },
+    {
+     "packetId": 23383,
+     "packetName": "3D-C1UL_00004C_202607241213_O_D_8c2ddc8e-0783-4663-a559-56bcbc15330d",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35990,
+       "recordId": 18321,
+       "frames": 20,
+       "bytesPerFrame": 33175911,
+       "firstFrame": "1784866409.200",
+       "lastFrame": "1784866428.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 33175911,
+     "estimateBytes": 663518220,
+     "status": null
+    },
+    {
+     "packetId": 23385,
+     "packetName": "3D-C1UL_00004C_202607241008_O_D_39319ed3-0ebc-49b4-bd93-0efd6799a9b3",
+     "batchId": 97,
+     "datasets": [
+      {
+       "datasetId": 35998,
+       "recordId": 18306,
+       "frames": 20,
+       "bytesPerFrame": 31373547,
+       "firstFrame": "1784858996.200",
+       "lastFrame": "1784859015.200",
+       "error": null
+      }
+     ],
+     "frames": 20,
+     "bytesPerFrame": 31373547,
+     "estimateBytes": 627470940,
+     "status": null
+    }
+   ],
+   "totalPackets": 119,
+   "totalFrames": 2380,
+   "totalEstimateBytes": 73331936260,
+   "emptyPackets": 0
+  }
+ ]
+}

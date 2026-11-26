@@ -1,0 +1,11 @@
+{
+ "project": 60,
+ "activity": "annotate",
+ "results": [
+  {
+   "dataset": 61867,
+   "record": 34259,
+   "status": "dry-run"
+  }
+ ]
+}

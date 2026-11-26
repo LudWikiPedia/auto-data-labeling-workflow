@@ -1,0 +1,13 @@
+Temporary server-only direct route added.
+{"read_saved_params_code": 0, "saved_password": true, "saved_username_present": true, "structure_size": 2120}
+{"dial_start_code": 0}
+{"state": 0, "error": 0, "elapsed": 0.03}
+{"state": 1, "error": 0, "elapsed": 0.05}
+{"state": 2, "error": 0, "elapsed": 0.06}
+{"test_timeout_seconds": 60}
+{"connected": false, "elapsed": 60.05}
+{"hangup_code": 0}
+{"state": 2, "error": 87, "elapsed": 60.06}
+Verified system Connected: False
+Temporary server-only direct route removed.
+Test complete.
